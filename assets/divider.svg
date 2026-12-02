@@ -1,0 +1,4 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="32" viewBox="0 0 1200 32" role="img" aria-label="Crimson energy divider">
+<defs><linearGradient id="line"><stop stop-color="#7c1426" stop-opacity="0"/><stop offset=".22" stop-color="#a91f36"/><stop offset=".5" stop-color="#ed4059"/><stop offset=".78" stop-color="#a91f36"/><stop offset="1" stop-color="#7c1426" stop-opacity="0"/></linearGradient><linearGradient id="beam"><stop stop-color="#ffb2be" stop-opacity="0"/><stop offset=".5" stop-color="#ffd5db"/><stop offset="1" stop-color="#ffb2be" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 16h1200" stroke="#a31930" stroke-opacity=".16" stroke-width="8"/><path d="M0 16h1200" stroke="url(#line)" stroke-width="1"/><rect x="-180" y="15" width="180" height="2" fill="url(#beam)"><animate attributeName="x" values="-180;1200" dur="5s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title description">
+<title id="title">Abdul Moeed Asad — Entrepreneur, Creative Developer, Robotics Student</title>
+<desc id="description">Engineering Ideas Into Digital Reality. White editorial type floats above a crimson planetary eclipse and its illuminated orbits.</desc>
+<defs>
+  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030305"/><stop offset=".42" stop-color="#09070a"/><stop offset=".7" stop-color="#12070b"/><stop offset="1" stop-color="#030305"/></linearGradient>
+  <radialGradient id="cloud"><stop stop-color="#a31832" stop-opacity=".55"/><stop offset=".28" stop-color="#5d0d20" stop-opacity=".38"/><stop offset=".65" stop-color="#270710" stop-opacity=".15"/><stop offset="1" stop-color="#070407" stop-opacity="0"/></radialGradient>
+  <radialGradient id="corona"><stop offset=".47" stop-color="#33030d" stop-opacity="0"/><stop offset=".65" stop-color="#7a0c20" stop-opacity=".16"/><stop offset=".76" stop-color="#ef324e" stop-opacity=".58"/><stop offset=".84" stop-color="#8d0e29" stop-opacity=".26"/><stop offset="1" stop-color="#6f071e" stop-opacity="0"/></radialGradient>
+  <radialGradient id="surface" cx="36%" cy="28%" r="78%"><stop stop-color="#40101a"/><stop offset=".31" stop-color="#1b0a0f"/><stop offset=".7" stop-color="#080709"/><stop offset="1" stop-color="#030305"/></radialGradient>
+  <radialGradient id="edge" cx="46%" cy="42%"><stop offset=".66" stop-color="#e93050" stop-opacity="0"/><stop offset=".92" stop-color="#d02442" stop-opacity=".1"/><stop offset="1" stop-color="#ff6275" stop-opacity=".44"/></radialGradient>
+  <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ef405b" stop-opacity="0"/><stop offset=".18" stop-color="#a11f36" stop-opacity=".38"/><stop offset=".5" stop-color="#ff6a7c" stop-opacity=".74"/><stop offset=".82" stop-color="#bd1c39" stop-opacity=".5"/><stop offset="1" stop-color="#f1425d" stop-opacity="0"/></linearGradient>
+  <linearGradient id="type" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".62" stop-color="#f8f5f6"/><stop offset="1" stop-color="#cfc9cb"/></linearGradient>
+  <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#050507" stop-opacity="0"/><stop offset=".2" stop-color="#050507" stop-opacity=".53"/><stop offset=".8" stop-color="#050507" stop-opacity=".53"/><stop offset="1" stop-color="#050507" stop-opacity="0"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  <filter id="smallGlow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+  <clipPath id="planetClip"><circle cx="800" cy="239" r="205"/></clipPath>
+</defs>
+<rect width="1600" height="500" fill="url(#space)"/>
+<!-- Layered nebulae and volumetric light -->
+<ellipse cx="805" cy="240" rx="760" ry="340" fill="url(#cloud)"/>
+<ellipse cx="260" cy="363" rx="400" ry="190" fill="url(#cloud)" opacity=".5"/>
+<ellipse cx="1390" cy="94" rx="420" ry="190" fill="url(#cloud)" opacity=".5"/>
+<path d="M-70 410 C260 288 425 414 737 264 S1260 49 1660 108" fill="none" stroke="#c31f3b" stroke-opacity=".13" stroke-width="70" filter="url(#soft)"/>
+<path d="M-30 462 C300 280 504 401 808 250 S1314 42 1635 94" fill="none" stroke="#f35468" stroke-opacity=".075" stroke-width="22" filter="url(#soft)"/>
+<g fill="#f7b9c2" opacity=".65"><circle cx="65" cy="62" r="1"/><circle cx="137" cy="237" r="1.2"/><circle cx="190" cy="108" r=".8"/><circle cx="245" cy="438" r="1.2"/><circle cx="288" cy="56" r="1.4"/><circle cx="350" cy="183" r=".8"/><circle cx="425" cy="76" r="1"/><circle cx="482" cy="373" r=".8"/><circle cx="532" cy="132" r="1.2"/><circle cx="591" cy="42" r=".8"/><circle cx="694" cy="71" r="1.3"/><circle cx="927" cy="57" r="1"/><circle cx="1027" cy="84" r=".9"/><circle cx="1100" cy="388" r="1.2"/><circle cx="1180" cy="76" r="1.2"/><circle cx="1243" cy="430" r=".9"/><circle cx="1321" cy="181" r="1.3"/><circle cx="1375" cy="46" r="1"/><circle cx="1443" cy="350" r="1.2"/><circle cx="1514" cy="141" r=".9"/><circle cx="1555" cy="419" r="1.3"/><animate attributeName="opacity" values=".5;.85;.5" dur="7s" repeatCount="indefinite"/></g>
+<!-- Distant orbital planes -->
+<ellipse cx="800" cy="242" rx="616" ry="135" transform="rotate(-10 800 242)" fill="none" stroke="url(#orbit)" stroke-width="1" opacity=".35"/>
+<ellipse cx="800" cy="242" rx="544" ry="177" transform="rotate(9 800 242)" fill="none" stroke="#c33a50" stroke-width=".8" opacity=".24"/>
+<ellipse cx="800" cy="239" rx="323" ry="301" fill="url(#corona)"/>
+<circle cx="800" cy="239" r="205" fill="url(#surface)" stroke="#d94159" stroke-opacity=".52" stroke-width="1.2"/>
+<g clip-path="url(#planetClip)"><ellipse cx="713" cy="128" rx="252" ry="120" fill="url(#cloud)" opacity=".48"/><path d="M524 312 C676 204 845 289 1072 145 M527 347 C705 231 856 318 1085 174 M566 395 C730 275 901 353 1094 226" stroke="#d75264" stroke-opacity=".11" stroke-width="1" fill="none"/><circle cx="800" cy="239" r="205" fill="url(#edge)"/></g>
+<!-- Near orbit and small traveling particles; each path is closed for seamless loops -->
+<ellipse cx="800" cy="258" rx="632" ry="126" transform="rotate(-10 800 258)" fill="none" stroke="url(#orbit)" stroke-width="1.3" opacity=".65"/>
+<ellipse cx="800" cy="258" rx="632" ry="126" transform="rotate(-10 800 258)" fill="none" stroke="#e92946" stroke-width="7" opacity=".16" filter="url(#smallGlow)"/>
+<g transform="rotate(-10 800 258)"><circle r="2.3" fill="#ffd5da"><animateMotion path="M168 258 A632 126 0 1 1 1432 258 A632 126 0 1 1 168 258" dur="18s" repeatCount="indefinite"/></circle><circle r="1.7" fill="#ff6c82"><animateMotion path="M1432 258 A632 126 0 1 1 168 258 A632 126 0 1 1 1432 258" dur="23s" repeatCount="indefinite"/></circle></g>
+<!-- A quiet dark veil keeps text clear against the illuminated planet. -->
+<rect x="65" y="153" width="1470" height="230" rx="100" fill="url(#shade)"/>
+<text x="800" y="231" text-anchor="middle" fill="#ca233d" fill-opacity=".34" filter="url(#smallGlow)" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="-2" textLength="1250" lengthAdjust="spacingAndGlyphs">ABDUL MOEED ASAD</text>
+<text x="800" y="231" text-anchor="middle" fill="url(#type)" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="-2" textLength="1250" lengthAdjust="spacingAndGlyphs">ABDUL MOEED ASAD</text>
+<text x="800" y="294" text-anchor="middle" fill="#e1d9dc" font-family="Arial, Helvetica, sans-serif" font-size="34" letter-spacing=".2">Entrepreneur <tspan fill="#e14e64">•</tspan> Creative Developer <tspan fill="#e14e64">•</tspan> Robotics Student</text>
+<text x="800" y="352" text-anchor="middle" fill="#f2bec6" font-family="Arial, Helvetica, sans-serif" font-size="31" letter-spacing=".8">Engineering Ideas Into Digital Reality</text>
+</svg>
