@@ -232,23 +232,20 @@ Currently pursuing
   </a>
 </p>
 
-<!--
-CONTRIBUTION CALENDAR:
-Enable after the first successful workflow run.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-crimson-light.svg">
+    <img src="./profile-3d-contrib/profile-crimson-dark.svg" width="100%" alt="3D contribution calendar">
+  </picture>
+</p>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution calendar">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdul-moeed-asad/abdul-moeed-asad/output/snake-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdul-moeed-asad/abdul-moeed-asad/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/abdul-moeed-asad/abdul-moeed-asad/output/snake.svg" width="100%" alt="Contribution snake animation">
+  </picture>
 </p>
--->
-
-<!--
-CONTRIBUTION SNAKE:
-Enable after the first successful workflow run.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/abdul-moeed-asad/abdul-moeed-asad/output/snake.svg" width="100%" alt="Contribution snake animation">
-</p>
--->
 
 <p align="center">
   <img src="./assets/divider.svg" width="100%">
