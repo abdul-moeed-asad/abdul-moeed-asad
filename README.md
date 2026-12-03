@@ -2,7 +2,12 @@
 <!-- ==================== HERO ==================== -->
 
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Abdul Moeed Asad — Creative Developer">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/hero-transparent-mobile-light.svg">
+    <source media="(max-width: 600px)" srcset="./assets/hero-transparent-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-transparent-light.svg">
+    <img src="./assets/hero-transparent.svg" width="100%" alt="Abdul Moeed Asad — Creative Developer">
+  </picture>
 </p>
 
 <p align="center">
@@ -31,7 +36,10 @@
 
 ## About Me
 
-<img align="right" src="./assets/coding-laptop.gif" width="43%" alt="Animated coding workstation">
+<picture>
+  <source type="image/png" srcset="./assets/coding-laptop-transparent.png">
+  <img align="right" src="./assets/coding-laptop.gif" width="43%" alt="Animated coding workstation">
+</picture>
 
 I am an **Entrepreneur, Creative Developer and Robotics & Intelligent Systems student** based in Pakistan.
 
@@ -62,41 +70,39 @@ My work brings together technology, business, creative development and intellige
 <h3 align="center">Frontend & Creative Development</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&theme=light">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&theme=dark" alt="Frontend technologies">
-  </picture>
+  <img src="./assets/icons/HTML.svg" width="48" height="48" alt="HTML5">
+  <img src="./assets/icons/CSS.svg" width="48" height="48" alt="CSS3">
+  <img src="./assets/icons/JavaScript.svg" width="48" height="48" alt="JavaScript">
+  <img src="./assets/icons/TypeScript.svg" width="48" height="48" alt="TypeScript">
+  <img src="./assets/icons/React-Dark.svg" width="48" height="48" alt="React">
+  <img src="./assets/icons/NextJS-Dark.svg" width="48" height="48" alt="Next.js">
+  <img src="./assets/icons/TailwindCSS-Dark.svg" width="48" height="48" alt="Tailwind CSS">
+  <img src="./assets/icons/ThreeJS-Dark.svg" width="48" height="48" alt="Three.js">
 </p>
 
 <h3 align="center">Backend & Database</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,postgres,prisma&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,postgres,prisma&theme=light">
-    <img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma&theme=dark" alt="Backend technologies">
-  </picture>
+  <img src="./assets/icons/NodeJS-Dark.svg" width="48" height="48" alt="Node.js">
+  <img src="./assets/icons/PostgreSQL-Dark.svg" width="48" height="48" alt="PostgreSQL">
+  <img src="./assets/icons/Prisma.svg" width="48" height="48" alt="Prisma">
 </p>
 
 <h3 align="center">Robotics & Embedded Systems</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,c,cpp&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=arduino,c,cpp&theme=light">
-    <img src="https://skillicons.dev/icons?i=arduino,c,cpp&theme=dark" alt="Robotics technologies">
-  </picture>
+  <img src="./assets/icons/Arduino.svg" width="48" height="48" alt="Arduino">
+  <img src="./assets/icons/C.svg" width="48" height="48" alt="C">
+  <img src="./assets/icons/CPP.svg" width="48" height="48" alt="C++">
 </p>
 
 <h3 align="center">Development & Deployment</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=light">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Development tools">
-  </picture>
+  <img src="./assets/icons/Git.svg" width="48" height="48" alt="Git">
+  <img src="./assets/icons/Github-Dark.svg" width="48" height="48" alt="GitHub">
+  <img src="./assets/icons/VSCode-Dark.svg" width="48" height="48" alt="VS Code">
+  <img src="./assets/icons/Vercel-Dark.svg" width="48" height="48" alt="Vercel">
 </p>
 
 <p align="center">
@@ -215,7 +221,7 @@ Currently pursuing
 <h2 align="center">The Developer Universe</h2>
 
 <p align="center">
-  <img src="./assets/planet.svg" width="100%" alt="Animated digital planet">
+  <img src="./assets/planet-transparent.svg" width="100%" alt="Animated digital planet">
 </p>
 
 <h3 align="center">GitHub Activity</h3>
@@ -257,7 +263,10 @@ Enable after the first successful workflow run.
 </p>
 
 <p align="center">
-  <img src="./assets/space-shooter.gif" width="75%" alt="Orbital defense space shooter animation">
+  <picture>
+    <source type="image/png" srcset="./assets/space-shooter-transparent.png">
+    <img src="./assets/space-shooter.gif" width="75%" alt="Orbital defense space shooter animation">
+  </picture>
 </p>
 
 <p align="center">
