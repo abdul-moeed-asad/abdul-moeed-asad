@@ -1,4 +1,4 @@
-﻿name: 3D contribution calendar
+name: 3D contribution calendar
 on:
   schedule:
     - cron: '37 21 * * *'
@@ -18,11 +18,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Commit dark calendar if changed
+      - name: Create transparent crimson variants
+        run: node .github/scripts/customize-contributions.cjs profile-3d-contrib/profile-night-view.svg profile-3d-contrib
+      - name: Commit calendars if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/profile-night-view.svg
+          git add profile-3d-contrib/profile-night-view.svg profile-3d-contrib/profile-crimson-light.svg profile-3d-contrib/profile-crimson-dark.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update 3D contribution calendar"
             git push
